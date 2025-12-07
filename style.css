@@ -1,0 +1,532 @@
+@font-face {font-family: 'Cafe24SurroundAir'; src: url('https://gcore.jsdelivr.net/gh/projectnoonnu/noonfonts_2105_2@1.0/Cafe24SsurroundAir.woff') format('woff');font-weight: normal;font-display: swap; }
+@font-face {font-family: 'GangwonEducationTteontteon'; src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2201-2@1.0/GangwonEduPowerExtraBoldA.woff') format('woff'); font-weight: normal;font-display: swap; }
+
+		/*--Animation--*/
+@keyframes floatUpDown {
+	0% {transform: translateY(0px);}
+    50% {transform: translateY(-25px);}
+    100% {transform: translateY(0px);}
+}
+@keyframes floatSideLR {
+    0% { transform: translateX(0); }
+    50% { transform: translateX(20px); }
+    100% { transform: translateX(0); }
+}
+@keyframes floatSideRL {
+    0% { transform: translateX(0); }
+    50% { transform: translateX(-20px); }
+    100% { transform: translateX(0); }
+}
+@keyframes autoRotateAnimation{
+	from{transform: rotate(90deg);}
+    to{transform: rotate(360deg);}
+}
+@keyframes autoShowAnimaton {
+    from {opacity: 0; transform: translateY(200px) scale(0.3);}
+    to {opacity: 1; transform: translateY(0) scale(1);}
+}
+@keyframes slider {
+	0%{transform: translateX(0%);}
+	10%{transform: translateX(-100%);}
+	20%{transform: translateX(-100%);}
+	30%{transform: translateX(-200%);}
+	40%{transform: translateX(-200%);}
+	50%{transform: translateX(-200%);}
+	60%{transform: translateX(-300%);}
+	70%{transform: translateX(-300%);}
+	80%{transform: translateX(-300%);}
+	90%{transform: translateX(0%);}
+	100%{transform: translateX(0%);}
+}
+.autoShow {animation: autoShowAnimaton; animation-timeline: view(70% 5%);
+}
+        /*--Main--*/
+body, section, h1, h2, p, footer {
+	margin: 0;
+	padding: 0;
+}
+body {
+	background: #6b6b6b;
+	overflow-x: hidden ;
+}
+section {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    width: 1280px;
+    max-width: 100%;
+}
+h1 {
+	font-size: 90px;
+	font-family: 'GangwonEducationTteontteon';
+	color: #CAD183;
+	text-align: left;
+	text-shadow: 0px 3px 10px rgba(0, 0, 0, 0.6);
+}
+h2 {
+	font-size: 60px;
+	font-family: 'GangwonEducationTteontteon';
+	text-shadow: 0px 3px 10px rgba(0, 0, 0, 0.6);
+}
+p {
+	font-size: 24px;
+	font-family: 'Cafe24SurroundAir';
+	color: #CAD183;
+	line-height: 1.5;
+}
+		/*--Nav--*/
+a {
+	text-decoration: none;
+	color: white;
+	font-size: 1rem;
+	font-weight: 600;
+	transition: color 0.3s; 
+	background: 0.3s;
+	font-family: 'Cafe24SurroundAir';
+}
+ul {
+	list-style: none;
+    display: flex;
+    align-items: center;
+   	gap: 20px;
+}
+nav {
+    background-color: transparent;
+    padding-top: 10px;
+    padding-bottom: 10px;
+   	box-shadow: 0px 3px 10px rgba(0, 0, 0, 0.1);
+   	position: sticky;
+    z-index: ;
+}
+nav ul li a {
+   	padding: 10px 20px;
+    border-radius: 20px;
+}
+nav ul li a:hover {
+	background-color: #66023C;
+    color: white;
+}
+.nav {
+}
+.flex {
+	display: flex; 
+	justify-content: space-between;
+}
+		/*--Page 1--*/
+.page1 {
+	background-image: linear-gradient(to bottom, transparent, black);
+	height: 800px;
+	overflow: hidden;
+}
+.star1 {
+	position: absolute;
+	width: 70%;
+	left: 10%;
+	filter: drop-shadow(0px 20px 20px rgba(0, 0, 0, 0.6));
+}
+.star1 img{
+	display: flex;
+}
+.title {
+	position: absolute; 
+	width: 70%;
+	margin: 70px;
+	margin-left: 10%;
+	font-size: 90px;
+	font-family: 'GangwonEducationTteontteon';
+	color: #CAD183;
+	text-align: left;
+	text-shadow: 0px 3px 10px rgba(0, 0, 0, 0.6);
+}
+.subtitle {
+	position: absolute;
+	left: 56%;
+	top: 470px;
+	text-align: center;
+}
+.controller {
+	position: relative; 
+	margin: 50px;
+    top: 60px;
+    max-width: 100%;
+    width: 900px;
+    filter: drop-shadow(0px 20px 20px rgba(0, 0, 0, 0.6));
+    animation: floatUpDown 4s ease-in-out infinite;
+}
+		/*--Page 2--*/
+.page2 {
+	background: black;
+	justify-content: center;
+	align-items: center;
+	display: flex;
+	height: 800px;
+}
+.text2 {
+    text-align: center;
+	line-height: 1.5;
+	margin: 0px;
+}
+.artboard {
+	width: 1000px;
+	max-width: 100%;
+}
+		/*--Page 3--*/
+.page3 {
+	background-image: linear-gradient(to bottom, black, #CAD183);
+	height: 800px;
+	justify-content: center;
+}
+.text3 {
+	text-align: center;
+	margin: 0px;
+	position: relative;
+	display: flex;
+	flex-wrap: wrap;
+	color: #CAD183;
+	width: 700px;
+}
+.star2 {
+	position: relative;
+	width: 650px;
+	max-width: 100%;
+	filter: drop-shadow(0px 20px 20px rgba(0, 0, 0, 0.6));
+}
+.rotate {
+	animation: autoRotateAnimation;
+	animation-timeline: view() ;
+}
+		/*--Page 4--*/
+.page4 {
+	background: #CAD183;
+	background-image: url(light-bulb.png);
+	background-size: 400px;
+	background-attachment: fixed;
+	background-position: 50%;
+	background-repeat: no-repeat;
+	height: 800px;
+
+}
+.text4 {
+	color: #66023C;
+	position: relative;
+}
+.boost {
+	max-width: 100%;
+	width: 890px;
+}
+.kid {
+	position: relative; 
+	justify-content: center;
+	max-width: 100%;
+    width: 1240px;
+    height: 170px;
+    position: cover;
+    filter: drop-shadow(0px 20px 20px rgba(0, 0, 0, 0.6));
+}
+.hair {
+	animation: 
+	floatSideLR 2s ease-in-out infinite;
+
+}
+.eyes {
+	animation: 
+	floatSideRL 2s ease-in-out infinite;
+}
+.mouth {
+	animation: 
+	floatSideLR 2s ease-in-out infinite;
+}
+.neck {
+	animation: 
+	floatSideRL 2s ease-in-out infinite;
+}
+.plus1 {
+	width: 280px;
+	margin-right: auto;
+}
+.plus2 {
+	width: 280px;
+	margin-left: auto;
+	text-align: right;
+}
+		/*--Page 5--*/
+.page5 {
+	background-image: linear-gradient(to bottom right,#CAD183, #66023C, black);
+	background-repeat: no-repeat;
+	background-size: cover;
+	height: 100%;
+}
+.container {
+	position: absolute;
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: center;
+}		
+.container .wrapper {
+	width: 400px;
+	height: 500px;
+	border-radius: 15px;
+	box-shadow: 10px 10px 20px rgba(0, 0, 0, 0.6);
+	margin: 60px;	
+	overflow: hidden;
+}
+.container .wrapperholder {
+	display: grid;
+	grid-template-columns: repeat(5, 100%);
+	height: 100%;
+	width: 100%;
+	animation: slider 15s ease-in-out infinite alternate;
+}
+.container #slider-img-1{
+	background-image: url(Zelda.jpg);
+	background-position: center;
+	background-size: cover;
+	background-repeat: no-repeat;
+}
+.container #slider-img-2{
+	background-image: url(terraria.jpg);
+	background-position: center;
+	background-size: cover;
+	background-repeat: no-repeat;
+}
+.container #slider-img-3{
+	background-image: url(overcooked.jpg);
+	background-position: center;
+	background-size: cover;
+	background-repeat: no-repeat;
+}
+.container #slider-img-4{
+	background-image: url(minecraft.webp);
+	background-position: center;
+	background-size: cover;
+	background-repeat: no-repeat;
+}
+.container #slider-img-5{
+	background-image: url(mario.png);
+	background-position: center;
+	background-size: cover;
+	background-repeat: no-repeat;
+}
+.container .buttonholder .button {
+	background-color: #CAD183;
+	width: 15px;
+	height: 15px;
+	border-radius: 15px;
+	display: inline-block;
+	margin: .3rem;
+}
+.container .buttonholder{
+	position: absolute;
+}
+.button:hover {
+	box-shadow: 0px 0px 7px 4px rgba(0, 0, 0, 0.6);
+}
+.example {
+	margin-top: 95px;
+	position: relative;
+	color: #CAD183;
+	writing-mode: vertical-rl;
+	text-orientation: upright;
+	letter-spacing: 2rem;
+}
+@media (max-width: 768px) {
+	.example {
+		writing-mode: horizontal-tb;
+		text-orientation: mixed;
+	}
+}
+.text5 {
+	width: 400px;
+	margin: 200px 60px;
+	position: relative;
+	color: #CAD183;
+	align-items: center;
+}
+		/*--Page 6--*/
+.page6 {
+	background-image: url(desk.jpg);
+	background-size: cover;
+	text-align: center;
+	height: 800px;
+}
+.text6 {
+	color: #CAD183;
+}
+.p1 {
+	background: rgba(202, 209, 131, 0.7);
+	color: #66023C;
+	max-width: 100%;
+	width: 700px;
+	padding: 20px;
+	box-sizing: border-box;
+	border-radius: 30px;
+	margin-top: 50px;
+	margin-bottom: 50px;
+	position: relative;
+}
+.p2 {
+	background: rgba(202, 209, 131, 0.7);;
+	color: #66023C;
+	width: 650px;
+	padding: 20px;
+	box-sizing: border-box;
+	border-radius: 30px;
+	margin-left: auto;
+}
+		/*--Page 7--*/
+.page7 {
+	background-image: url(giphy.gif);
+	background-color: #CAD183;
+	background-blend-mode: overlay;
+	background-repeat: repeat;
+	background-size: 15% auto;
+}
+		/*--Page 8--*/
+.page8 {
+	background-image: linear-gradient(to top, white, #CAD183), url(MichiganStateUni.png);
+	padding-top: 40px;
+	background-size: cover;
+	background-repeat: no-repeat;
+	background-blend-mode: lighten;
+	justify-content: center;
+	align-items: center;
+	display: flex;
+	height: 800px;
+}
+.text8 {
+	color: #66023C;
+	margin-top: 40px;
+	width: 600px;
+}
+.box8 {
+	justify-content: center;
+	text-align: center;
+}
+		/*--Page 9--*/
+.page9 {
+	background: white;
+	height: 800px;
+}
+.text9 {
+	text-align: center;
+	margin-left: 40px;
+	margin-top: 20px;
+	color: #66023C;
+}
+.minecraftgallery {
+	display: flex;
+	flex-wrap: wrap;
+	font-size: 40px;
+	justify-content: center;
+}
+.gallery {
+	height: 650px;
+	max-width: 100%;
+	width: 1200px;
+	display: flex;
+	margin: 10px;
+	box-sizing: border-box;
+}
+.gallery:hover .active{
+	flex-basis: 0;
+	}
+.image-box {
+	margin: 0 1%;
+	flex-grow: 1;
+	flex-basis: 0;
+	transition: 1s;
+	justify-content: center;
+	filter: drop-shadow(0px 20px 20px rgba(0, 0, 0, 0.6));
+}
+.image-box:nth-child(1):hover{
+	flex-basis: 50%;
+}
+.active{
+	flex-basis: 50%;
+}
+.image-box img {
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+	transition: .8s;
+	border-radius: 40px;
+}
+.image-box:hover {
+	flex-basis: 50%;
+}
+		/*--Page13--*/
+.page13 {
+	background-color: white;
+	justify-content: center;
+	align-items: center;
+	display: flex;
+	height: 800px;
+}
+.text13 {
+	position: relative;
+	color: #66023C;
+	text-align: center;
+	line-height: 1.5;
+	margin: 0px;
+}
+.box6 {
+	display: flex;
+	gap: 20px;
+	justify-content: center;
+	align-items: center;
+}
+.star3 {
+
+	position: relative;
+	height: 90px;
+	top: -50px;
+	filter: drop-shadow(0px 20px 20px rgba(0, 0, 0, 0.6));
+}
+		/*--Footer--*/
+footer {
+	background: linear-gradient(to bottom, white, #66023C, #66023C);
+	height: 800px;
+}
+.footer-content {
+	position: absolute;
+	display: flex;
+	gap: 50px;
+	margin-top: 30px;
+	margin-bottom: 30px;
+	overflow: hidden;
+}
+.footer-col {
+	width: 300px;
+}
+.footer-col h2 {
+	max-width: 100%;
+	font-size: 40px;
+	margin-bottom: 20px;
+	color: #CAD183;
+}
+.footer-col p {
+	max-width: 100%;
+	margin: 6px
+}
+.footer-col a {
+	color: #CAD183;
+	text-decoration: none;
+}
+.footer-col a:hover {
+	text-decoration: underline;
+}
+.footer-bottom {
+	max-width: 100%;
+	text-align: center;
+	padding-top: 20px;
+	margin-bottom: 30px;
+}
+.line {
+	height:1px; 
+	background-color:#CAD183; 
+	max-width: 100%;
+	width:1100px; 
+
+}
