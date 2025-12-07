@@ -55,8 +55,6 @@ section {
     justify-content: center;
     align-items: center;
     min-height: 100vh;
-    width: 1280px;
-    max-width: 100%;
 }
 h1 {
 	font-size: 90px;
@@ -118,7 +116,6 @@ nav ul li a:hover {
 .page1 {
 	background-image: linear-gradient(to bottom, transparent, black);
 	height: 800px;
-	overflow: hidden;
 }
 .star1 {
 	position: absolute;
@@ -166,11 +163,12 @@ nav ul li a:hover {
 .text2 {
     text-align: center;
 	line-height: 1.5;
+	max-width: 100%;
+	width: 1000px;
 	margin: 0px;
 }
 .artboard {
 	width: 1000px;
-	max-width: 100%;
 }
 		/*--Page 3--*/
 .page3 {
@@ -257,9 +255,10 @@ nav ul li a:hover {
 	background-repeat: no-repeat;
 	background-size: cover;
 	height: 100%;
+	padding: 40px;
 }
 .container {
-	position: absolute;
+	position: relative;
 	display: flex;
 	flex-wrap: wrap;
 	justify-content: center;
@@ -469,6 +468,7 @@ nav ul li a:hover {
 	color: #66023C;
 	text-align: center;
 	line-height: 1.5;
+	width: 700px;
 	margin: 0px;
 }
 .box6 {
@@ -487,27 +487,24 @@ nav ul li a:hover {
 		/*--Footer--*/
 footer {
 	background: linear-gradient(to bottom, white, #66023C, #66023C);
-	height: 800px;
+}
+.footer {
+	height: 630px;
 }
 .footer-content {
-	position: absolute;
 	display: flex;
 	gap: 50px;
-	margin-top: 30px;
 	margin-bottom: 30px;
-	overflow: hidden;
 }
 .footer-col {
 	width: 300px;
 }
 .footer-col h2 {
-	max-width: 100%;
 	font-size: 40px;
 	margin-bottom: 20px;
 	color: #CAD183;
 }
 .footer-col p {
-	max-width: 100%;
 	margin: 6px
 }
 .footer-col a {
@@ -518,7 +515,6 @@ footer {
 	text-decoration: underline;
 }
 .footer-bottom {
-	max-width: 100%;
 	text-align: center;
 	padding-top: 20px;
 	margin-bottom: 30px;
@@ -526,7 +522,8 @@ footer {
 .line {
 	height:1px; 
 	background-color:#CAD183; 
-	max-width: 100%;
 	width:1100px; 
+	margin:30px;
+	margin-top: 100px;
 
 }
